@@ -3,65 +3,53 @@
   "title": "EP16 | THE LONG VACATION",
   "date": "2026-12-03",
   "published": false,
-  "description": "---",
+  "description": "Everyone has to take a long vacation eventually. This episode explores the great unknown through a collection of songs about mortality, endings, and what we leave behind. A little morbid, a little sentimental, and perhaps not quite as gloomy as it sounds. No need to pack a bag.",
   "image": "/episode-icons/16.png",
   "audioSrc": "https://bucket.consolidated.radio/e16%20The%20Long%20Vacation.mp3",
   "tracks": [
     {
-      "artist": "TSUCHIE",
-      "title": "TUBED (DRUM PLEASE!!!!)"
+      "artist": "THE FELICE BROTHERS",
+      "title": "POOR BLIND BIRDS"
     },
     {
-      "artist": "TROOPER SALUTE",
-      "title": "ZETSUEN"
+      "artist": "BRIGHT EYES",
+      "title": "DOUBLE JOE"
     },
     {
-      "artist": "GRANDADDY",
-      "title": "A.M. 180"
+      "artist": "DAN REEDER",
+      "title": "BORN A WORM"
     },
     {
-      "artist": "RATATAT",
-      "title": "DRUGS"
+      "artist": "I DON'T WANT TO DIE (IN THE HOSPITAL)",
+      "title": "CONOR OBERST"
     },
     {
-      "artist": "FRANK OCEAN",
-      "title": "WHITE FERRARI (HOUSE REMIX)"
+      "artist": "DAN REEDER",
+      "title": "MAYBE"
     },
     {
-      "artist": "FRANK OCEAN",
-      "title": "GODSPEED (HOUSE REMIX)"
+      "artist": "CONOR OBERST",
+      "title": "COUNTING SHEEP"
     },
     {
-      "artist": "FRANK OCEAN",
-      "title": "IVY (HOUSE REMIX)"
+      "artist": "WAITING AROUND TO DIE",
+      "title": "TOWNES VAN ZANDT"
     },
     {
-      "artist": "ELTON JOHN",
-      "title": "DANIEL"
+      "artist": "DAN REEDER & FELICE COUNTY FAIR",
+      "title": "SONG TO DIE TO"
     },
     {
-      "artist": "THE TEARDROP EXPLODES",
-      "title": "BOUNCING BABIES"
+      "artist": "THE FELICE BROTHERS",
+      "title": "BE AT REST"
     },
     {
-      "artist": "THE FRESHIES",
-      "title": "I CAN'T GET 'BOUNCING BABIES' BY THE TEARDROP EXPLODES"
+      "artist": "BRIGHT EYES",
+      "title": "ARC OF TIME (TIME CODE) [COMPANION VERSION]"
     },
     {
-      "artist": "MARK COTTRELL",
-      "title": "I CAN'T GET 'I CAN'T GET BOUNCING BABIES BY THE TEARDROP EXPLODES' BY THE FRESHIES"
-    },
-    {
-      "artist": "THE REPLACEMENTS",
-      "title": "SWINGIN PARTY"
-    },
-    {
-      "artist": "POLYPHONIC SIZE",
-      "title": "WINSTON AND JULIA"
-    },
-    {
-      "artist": "FLOCK OF SEAGULLS",
-      "title": "WISHING (IF I HAD A PHOTOGRAPH OF YOU) (EXTENDED)"
+      "artist": "BRIGHT EYES",
+      "title": "SINGULARITY"
     }
   ]
 }
