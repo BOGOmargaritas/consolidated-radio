@@ -50,6 +50,31 @@ const pathname = Astro.url.pathname;
       rel="stylesheet"
     />
     <Analytics />
+    
+      </head>
+      <body class={scrollNav ? "scroll-nav" : undefined}>
+        {!hideVisualizer && <canvas id="visualizer" />}
+        <a href="/" class="logo">
+          <img id="logoImg" src="/badge-cream-1.png" />
+        </a>
+        <nav class="site-nav">
+          <a
+            href="/archive/"
+            class={pathname.startsWith("/archive") ? "active" : ""}>ARCHIVE</a
+          >
+        </nav>
+    
+        <div class="rss">
+          <a href="https://consolidated.radio/rss.xml"><img src="/rss.png" /></a>
+        </div>
+    
+        <div class="ffs">
+          <a href="https://fruitfly.supply"><img src="/ffspin.png" /></a>
+        </div>
+        <slot />
+      </body>
+    </html>
+    
     <style is:inline>
       @font-face {
         font-family: "OPTIImprovNewWideNine";
@@ -193,29 +218,6 @@ const pathname = Astro.url.pathname;
         }
       }
     </style>
-  </head>
-  <body class={scrollNav ? "scroll-nav" : undefined}>
-    {!hideVisualizer && <canvas id="visualizer" />}
-    <a href="/" class="logo">
-      <img id="logoImg" src="/badge-cream-1.png" />
-    </a>
-    <nav class="site-nav">
-      <a
-        href="/archive/"
-        class={pathname.startsWith("/archive") ? "active" : ""}>ARCHIVE</a
-      >
-    </nav>
-
-    <div class="rss">
-      <a href="https://consolidated.radio/rss.xml"><img src="/rss.png" /></a>
-    </div>
-
-    <div class="ffs">
-      <a href="https://fruitfly.supply"><img src="/ffspin.png" /></a>
-    </div>
-    <slot />
-  </body>
-</html>
 
 <script>
   // ── VISUALIZER ──────────────────────────────
