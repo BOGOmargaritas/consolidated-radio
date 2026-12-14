@@ -1,0 +1,75 @@
+{
+  "number": 17,
+  "title": "EP17 | THE CHRISTMAS VACATION",
+  "date": "2026-12-17",
+  "published": false,
+  "description": "Pack your bags and settle in for a festive journey through the music of Christmas! Romance, grooves, & Christmas blues.",
+  "image": "/episode-icons/17.png",
+  "audioSrc": "https://bucket.consolidated.radio/e17%20The%20Christmas%20Vacation.mp3",
+  "tracks": [
+    {
+      "artist": "VINCE GUARALDI TRIO",
+      "title": "O TANNENBAUM"
+    },
+    {
+      "artist": "THE WAITRESSES",
+      "title": "CHRISTMAS WRAPPING"
+    },
+    {
+      "artist": "HOT HOT HEAT",
+      "title": "CHRISTMAS DAY IN THE SUN"
+    },
+    {
+      "artist": "EELS",
+      "title": "CHRISTMAS IS GOING TO THE DOGS"
+    },
+    {
+      "artist": "OTIS REDDING",
+      "title": "MERRY CHRISTMAS BABY"
+    },
+    {
+      "artist": "LEONA NAESS",
+      "title": "MERRY CHRISTMAS"
+    },
+    {
+      "artist": "RON SEXSMITH",
+      "title": "MAYBE THIS CHRISTMAS"
+    },
+    {
+      "artist": "THE RAVEONETTES",
+      "title": "THE CHRISTMAS SONG"
+    },
+    {
+      "artist": "BRIGHT EYES",
+      "title": "BLUE CHRISTMAS"
+    },
+    {
+      "artist": "PHOEBE BRIDGERS",
+      "title": "CHRISTMAS SONG"
+    },
+    {
+      "artist": "KATY KIRBY",
+      "title": "SO MUCH WINE, MERRY CHRISTMAS"
+    },
+    {
+      "artist": "CHRISTIAN LEE HUTSON",
+      "title": "THE CHRISTMAS SONG"
+    },
+    {
+      "artist": "THE FELICE BROTHERS",
+      "title": "MURDER BY MISTLETOE"
+    },
+    {
+      "artist": "BRIGHT EYES",
+      "title": "SILVER BELLS"
+    },
+    {
+      "artist": "JOHN PRINE",
+      "title": "SILENT NIGHT ALL DAY LONG"
+    },
+    {
+      "artist": "BRIGHT EYES",
+      "title": "CHRISTMAS IN PRISON"
+    }
+  ]
+}
