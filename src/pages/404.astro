@@ -1,0 +1,113 @@
+---
+import DefaultLayout from "../layouts/default.astro";
+import { getCollection } from "astro:content";
+---
+
+<!doctype html>
+<html>
+  <body style="background-color: black;">
+    <div class="page">
+      <h1>404</h1>
+      <div class="text">go back pls ;)</div>
+      <div class="btn-container">
+        <a href="/">
+          <button class="rounded-btn">Back</button>
+        </a>
+      </div>
+    </div>
+
+    <div class="random-text">
+      <p>
+        You know, you really weren't supposed to see this page. It's kind of
+        embarrassing if I am being honest... I spent an obnoxiously long time
+        messing with the spacing for that "404" up there, and now you're just
+        standing here looking at an empty black void while I scramble to make
+        small talk. I mean, how did you even get here? Did you type the URL in
+        manually just to see what would happen, or did I leave a broken link
+        lying around somewhere like a digital tripwire? Either way, this is
+        pretty awkward. I didn't tidy up, there's no background music playing,
+        and I'm basically just typing this out in real time hoping you don't
+        notice how sparse the place is. Now we're both just stuck in this weird
+        little standoff where you keep reading to see if there's a punchline at
+        the end, and I keep writing because it feels rude to just stop
+        mid-thought. Spoiler: there is no punchline. It's literally just HTML, a
+        little bit of CSS, and my own questionable time management skills
+        holding this entire corner of the internet together. Honestly, there
+        isn't even anything good down here. No secret menu, no hidden discount
+        code, just me stalling so you'll eventually get bored and hit that very
+        nicely rounded "Back" button I made. Seriously, hover over it - the
+        color transition took me at least fifteen minutes to get right. Go
+        ahead, give it a click. Pretend we never met.
+      </p>
+    </div>
+  </body>
+</html>
+
+<style>
+  body {
+    margin: 0;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Keeps .page centered in the initial screen */
+    align-items: center;
+    min-height: 100vh;
+    text-align: center;
+  }
+
+  h1 {
+    color: #ffecdc;
+    font-family: "OPTIImprovNewWideNine";
+    font-size: 100px;
+    margin-bottom: -15px;
+  }
+
+  .text {
+    color: #ffecdc;
+    font-family: "OPTIImprovNewWideNine";
+    display: flex;
+    justify-content: center;
+  }
+
+  .btn-container {
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+  }
+
+  .rounded-btn {
+    background-color: black;
+    border: 1px solid #ffecdc;
+    border-radius: 50px;
+    color: #ffecdc;
+    padding: 10px 20px;
+    font-family: "BNBergen", Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition:
+      background-color 0.3s ease,
+      color 0.3s ease;
+  }
+
+  .rounded-btn:hover {
+    background-color: #ffecdc;
+    color: black;
+  }
+
+  .random-text {
+    position: absolute;
+    top: 90vh; /* Anchors the top of the text 78% down the screen */
+    padding-left: 1px;
+    padding-right: 1px;
+    max-width: 100%;
+  }
+
+  .random-text p {
+    color: #ffecdc;
+    font-family: "BNBergen", Arial, Helvetica, sans-serif;
+    font-weight: 500;
+    line-height: 20px;
+    text-align: justify;
+  }
+</style>
