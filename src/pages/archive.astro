@@ -25,40 +25,38 @@ const firstDate = first
   <div class="archive-flow">
     <div class="archive-content">
       <div class="ep-list" id="epList">
-        {
-          episodes.map((ep, i) => {
-            const dateStr = new Date(ep.data.date)
-              .toLocaleDateString("en-US", {
-                month: "2-digit",
-                day: "2-digit",
-                year: "numeric",
-              })
-              .replace(/\//g, ".");
+        {episodes.map((ep, i) => {
+          const dateStr = new Date(ep.data.date)
+            .toLocaleDateString("en-US", {
+              month: "2-digit",
+              day: "2-digit",
+              year: "numeric",
+            })
+            .replace(/\//g, ".");
 
-            return (
-              <>
-                {i === 0 && <div class="latest-label">LATEST EPISODE</div>}
+          return (
+            <>
+              {i === 0 && <div class="latest-label">LATEST EPISODE</div>}
 
-                <div
-                  class={`ep-card-wrapper${i === 0 ? " active" : ""}`}
-                  data-title={ep.data.title}
-                  data-date={dateStr}
-                  data-desc={ep.data.description}
-                  data-tracks={JSON.stringify(ep.data.tracks)}
-                >
-                  <RadioPlayer
-                    title={ep.data.title}
-                    image={ep.data.image}
-                    description={ep.data.description}
-                    audioSrc={ep.data.audioSrc}
-                    tracks={ep.data.tracks}
-                    hideInfoPanel
-                  />
-                </div>
-              </>
-            );
-          })
-        }
+              <div
+                class={`ep-card-wrapper${i === 0 ? " active" : ""}`}
+                data-title={ep.data.title}
+                data-date={dateStr}
+                data-desc={ep.data.description}
+                data-tracks={JSON.stringify(ep.data.tracks)}
+              >
+                <RadioPlayer
+                  title={ep.data.title}
+                  image={ep.data.image}
+                  description={ep.data.description}
+                  audioSrc={ep.data.audioSrc}
+                  tracks={ep.data.tracks}
+                  hideInfoPanel
+                />
+              </div>
+            </>
+          );
+        })}
       </div>
 
       <div class="ep-detail" id="epDetail">
@@ -77,7 +75,9 @@ const firstDate = first
             {first ? first.data.description : ""}
           </div>
 
-          <div class="detail-date" id="descDate">{firstDate}</div>
+          <div class="detail-date" id="descDate">
+            {firstDate}
+          </div>
         </div>
 
         <div
@@ -88,19 +88,15 @@ const firstDate = first
           <div class="detail-tracklist-label">TRACKLIST:</div>
 
           <div class="detail-tracklist" id="tracklistEl">
-            {
-              first &&
-                first.data.tracks.map(
-                  (t: { artist: string; title: string }) => (
-                    <div class="track-row">
-                      <div class="dot" />
-                      <div class="track-name">
-                        {t.artist} - {t.title}
-                      </div>
-                    </div>
-                  ),
-                )
-            }
+            {first &&
+              first.data.tracks.map((t: { artist: string; title: string }) => (
+                <div class="track-row">
+                  <div class="dot" />
+                  <div class="track-name">
+                    {t.artist} - {t.title}
+                  </div>
+                </div>
+              ))}
           </div>
         </div>
       </div>
@@ -170,7 +166,7 @@ const firstDate = first
   }
 
   .latest-label {
-    font-family: "OPTIImprovNewWideNine", sans-serif;
+    font-family: "Consolidated", sans-serif;
     font-size: 0.6rem;
     letter-spacing: 0.14em;
     color: #ffecdc;
@@ -233,7 +229,7 @@ const firstDate = first
   }
 
   .detail-header {
-    font-family: "OPTIImprovNewWideNine", sans-serif;
+    font-family: "Consolidated", sans-serif;
     font-size: clamp(1.6rem, 3.5vw, 2.6rem);
     line-height: 1.05;
     letter-spacing: 0.04em;
@@ -248,7 +244,7 @@ const firstDate = first
     background: #ffecdc;
     border: 2px solid #ffecdc;
     border-radius: 18px;
-    font-family: "OPTIImprovNewWideNine", sans-serif;
+    font-family: "Consolidated", sans-serif;
     overflow: hidden;
   }
 
@@ -285,7 +281,7 @@ const firstDate = first
     border: 2px solid #ffecdc;
     border-radius: 18px;
     overflow: hidden;
-    font-family: "OPTIImprovNewWideNine", sans-serif;
+    font-family: "Consolidated", sans-serif;
   }
 
   .detail-tracklist-label {
@@ -323,7 +319,7 @@ const firstDate = first
   }
 
   .detail-tracklist :global(.track-name) {
-    font-family: "OPTIImprovNewWideNine", sans-serif;
+    font-family: "Consolidated", sans-serif;
     font-size: 0.65rem;
     letter-spacing: 0.07em;
     color: #ffecdc;
