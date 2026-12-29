@@ -1,11 +1,14 @@
 ---
-import DefaultLayout from "../layouts/default.astro";
-import { getCollection } from "astro:content";
 ---
 
 <!doctype html>
-<html>
-  <body style="background-color: black;">
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>404 - Page Not Found</title>
+  </head>
+  <body>
     <div class="page">
       <h1>404</h1>
       <div class="text">go back pls ;)</div>
@@ -30,45 +33,70 @@ import { getCollection } from "astro:content";
         notice how sparse the place is. Now we're both just stuck in this weird
         little standoff where you keep reading to see if there's a punchline at
         the end, and I keep writing because it feels rude to just stop
-        mid-thought. Spoiler: there is no punchline. It's literally just HTML, a
-        little bit of CSS, and my own questionable time management skills
-        holding this entire corner of the internet together. And the fact that
-        you actually scrolled down for this? Bold move. Most people see a 404,
-        sigh, and immediately hit the back button, yet here you are, willingly
-        plunging deeper into the void just to see how far the rambling goes. At
-        this point we're basically roommates in an unfinished digital basement.
-        Honestly, there isn't even anything good down here. No secret menu, no
-        hidden discount code, just me stalling so you'll eventually get bored
-        and hit that very nicely rounded "Back" button I made. Seriously, hover
-        over it - the color transition took me at least fifteen minutes to get
-        right. Go ahead, give it a click. Pretend we never met.
+        mid-thought. Spoiler alert: there is no punchline. It's literally just
+        HTML, a little bit of CSS, and my own questionable time management
+        skills holding this entire corner of the internet together. And the fact
+        that you actually scrolled down for this? Bold move. Most people see a
+        404, sigh, and immediately hit the back button, yet here you are,
+        willingly plunging deeper into the void just to see how far the rambling
+        goes. At this point we're basically roommates in an unfinished digital
+        basement. Honestly, there isn't even anything good down here. No secret
+        menu, no hidden discount code, just me stalling so you'll eventually get
+        bored and hit that very nicely rounded "Back" button I made. Seriously,
+        hover over it - the color transition took me at least fifteen minutes to
+        get right. Go ahead, give it a click. Pretend we never met.
       </p>
     </div>
   </body>
 </html>
 
 <style>
+  /* Update the url() paths below to match where your font files live in /public/fonts/ */
+  @font-face {
+    font-family: "OPTIImprovNewWideNine";
+    src:
+      url("/fonts/OPTIImprovNewWideNine.woff2") format("woff2"),
+      url("/fonts/OPTIImprovNewWideNine.woff") format("woff"),
+      url("/fonts/OPTIImprovNewWideNine.otf") format("opentype");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: "BNBergen";
+    src:
+      url("/fonts/BNBergen.woff2") format("woff2"),
+      url("/fonts/BNBergen.woff") format("woff"),
+      url("/fonts/BNBergen.otf") format("opentype");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+  }
+
   body {
+    background-color: black;
     margin: 0;
     position: relative;
     display: flex;
     flex-direction: column;
-    justify-content: center; /* Keeps .page centered in the initial screen */
+    justify-content: center; /* Keeps .page centered in the visible mobile screen */
     align-items: center;
-    min-height: 100vh;
+    min-height: 100dvh; /* Uses true dynamic viewport height on mobile */
     text-align: center;
   }
 
   h1 {
     color: #ffecdc;
-    font-family: "OPTIImprovNewWideNine";
+    font-family: "OPTIImprovNewWideNine", sans-serif;
     font-size: 100px;
+    margin-top: 0; /* Removes default browser top margin that pushed it down */
     margin-bottom: -15px;
   }
 
   .text {
     color: #ffecdc;
-    font-family: "OPTIImprovNewWideNine";
+    font-family: "OPTIImprovNewWideNine", sans-serif;
     display: flex;
     justify-content: center;
   }
@@ -101,10 +129,10 @@ import { getCollection } from "astro:content";
 
   .random-text {
     position: absolute;
-    top: 95vh; /* Anchors the top of the text 78% down the screen */
-    padding-left: 1px;
-    padding-right: 1px;
+    top: 95dvh; /* Anchors the top of the text just above the bottom fold */
+    padding: 0 20px 40px 20px; /* Adds side padding so justified text doesn't touch screen edges */
     max-width: 100%;
+    box-sizing: border-box;
   }
 
   .random-text p {
