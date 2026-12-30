@@ -45,8 +45,8 @@ const tiers = [
     name: "OPERATOR",
     monthly: 10,
     annual: 100,
-    monthlyUrl: "https://buy.stripe.com/28E7sL5IT9eJaUxdy43VC03",
-    annualUrl: "https://buy.stripe.com/00w3cvc7h2Qle6J9hO3VC0a",
+    monthlyUrl: "https://buy.stripe.com/dRm00j8V576BaUx9hO3VC0b",
+    annualUrl: "https://buy.stripe.com/bJe7sL3ALbmRfaNeC83VC0c",
     description: "For those who want to help take things further.",
     intro:
       "An especially generous contribution to the station. Your support helps make Consolidated Radio bigger, stranger, and more ambitious.",
@@ -77,63 +77,65 @@ const tiers = [
     </header>
 
     <section class="tiers" aria-label="Membership tiers">
-      {tiers.map((tier) => (
-        <article class="tier-card" data-tier={tier.id}>
-          <div class="tier-content">
-            <h2>{tier.name}</h2>
+      {
+        tiers.map((tier) => (
+          <article class="tier-card" data-tier={tier.id}>
+            <div class="tier-content">
+              <h2>{tier.name}</h2>
 
-            <div class="price">
-              <strong
-                class="price-value"
-                data-monthly={tier.monthly}
-                data-yearly={tier.annual}
+              <div class="price">
+                <strong
+                  class="price-value"
+                  data-monthly={tier.monthly}
+                  data-yearly={tier.annual}
+                >
+                  ${tier.monthly}
+                </strong>
+
+                <span class="price-period">/ month</span>
+              </div>
+
+              <div class="yearly-note" hidden>
+                Billed annually
+              </div>
+
+              <a
+                class="upgrade-button"
+                href={tier.monthlyUrl}
+                data-monthly-url={tier.monthlyUrl}
+                data-yearly-url={tier.annualUrl}
               >
-                ${tier.monthly}
-              </strong>
+                Subscribe
+              </a>
 
-              <span class="price-period">/ month</span>
+              <div class="description">
+                <p>{tier.description}</p>
+                <p>{tier.intro}</p>
+              </div>
+
+              <div class="benefits">
+                <strong>Tier Benefits:</strong>
+
+                <ul>
+                  {tier.benefits.map((benefit) => (
+                    <li>{benefit}</li>
+                  ))}
+                </ul>
+              </div>
+
+              <div class="extra-content">
+                <p>{tier.extra}</p>
+
+                <p>
+                  Memberships renew automatically according to your selected
+                  billing period. You can manage or cancel your membership at
+                  any time.
+                </p>
+              </div>
             </div>
-
-            <div class="yearly-note" hidden>
-              Billed annually
-            </div>
-
-            <a
-              class="upgrade-button"
-              href={tier.monthlyUrl}
-              data-monthly-url={tier.monthlyUrl}
-              data-yearly-url={tier.annualUrl}
-            >
-              Subscribe
-            </a>
-
-            <div class="description">
-              <p>{tier.description}</p>
-              <p>{tier.intro}</p>
-            </div>
-
-            <div class="benefits">
-              <strong>Tier Benefits:</strong>
-
-              <ul>
-                {tier.benefits.map((benefit) => (
-                  <li>{benefit}</li>
-                ))}
-              </ul>
-            </div>
-
-            <div class="extra-content">
-              <p>{tier.extra}</p>
-
-              <p>
-                Memberships renew automatically according to your selected
-                billing period. You can manage or cancel your membership at any
-                time.
-              </p>
-            </div>
-          </div>
-        </article>
-      ))}
+          </article>
+        ))
+      }
     </section>
 
     <div class="expand-all">
@@ -255,9 +257,11 @@ const tiers = [
 
   .page-header h1 {
     font-size: clamp(26px, 3vw, 34px);
+    font-family: "Consolidated", sans-serif;
     font-weight: 600;
-    margin: 0 0 24px;
-    letter-spacing: -1px;
+    margin: 0 0 12px;
+    padding-top: 6px;
+    letter-spacing: 1px;
   }
 
   /* BILLING TOGGLE */
@@ -540,7 +544,6 @@ const tiers = [
 
   /* TYPOGRAPHY */
 
-  .page-header h1,
   .tier-content h2,
   .price-value {
     font-family: "Consolidated", sans-serif;
