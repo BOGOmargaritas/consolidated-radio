@@ -25,38 +25,40 @@ const firstDate = first
   <div class="archive-flow">
     <div class="archive-content">
       <div class="ep-list" id="epList">
-        {episodes.map((ep, i) => {
-          const dateStr = new Date(ep.data.date)
-            .toLocaleDateString("en-US", {
-              month: "2-digit",
-              day: "2-digit",
-              year: "numeric",
-            })
-            .replace(/\//g, ".");
+        {
+          episodes.map((ep, i) => {
+            const dateStr = new Date(ep.data.date)
+              .toLocaleDateString("en-US", {
+                month: "2-digit",
+                day: "2-digit",
+                year: "numeric",
+              })
+              .replace(/\//g, ".");
 
-          return (
-            <>
-              {i === 0 && <div class="latest-label">LATEST EPISODE</div>}
+            return (
+              <>
+                {i === 0 && <div class="latest-label">LATEST EPISODE</div>}
 
-              <div
-                class={`ep-card-wrapper${i === 0 ? " active" : ""}`}
-                data-title={ep.data.title}
-                data-date={dateStr}
-                data-desc={ep.data.description}
-                data-tracks={JSON.stringify(ep.data.tracks)}
-              >
-                <RadioPlayer
-                  title={ep.data.title}
-                  image={ep.data.image}
-                  description={ep.data.description}
-                  audioSrc={ep.data.audioSrc}
-                  tracks={ep.data.tracks}
-                  hideInfoPanel
-                />
-              </div>
-            </>
-          );
-        })}
+                <div
+                  class={`ep-card-wrapper${i === 0 ? " active" : ""}`}
+                  data-title={ep.data.title}
+                  data-date={dateStr}
+                  data-desc={ep.data.description}
+                  data-tracks={JSON.stringify(ep.data.tracks)}
+                >
+                  <RadioPlayer
+                    title={ep.data.title}
+                    image={ep.data.image}
+                    description={ep.data.description}
+                    audioSrc={ep.data.audioSrc}
+                    tracks={ep.data.tracks}
+                    hideInfoPanel
+                  />
+                </div>
+              </>
+            );
+          })
+        }
       </div>
 
       <div class="ep-detail" id="epDetail">
@@ -88,15 +90,19 @@ const firstDate = first
           <div class="detail-tracklist-label">TRACKLIST:</div>
 
           <div class="detail-tracklist" id="tracklistEl">
-            {first &&
-              first.data.tracks.map((t: { artist: string; title: string }) => (
-                <div class="track-row">
-                  <div class="dot" />
-                  <div class="track-name">
-                    {t.artist} - {t.title}
-                  </div>
-                </div>
-              ))}
+            {
+              first &&
+                first.data.tracks.map(
+                  (t: { artist: string; title: string }) => (
+                    <div class="track-row">
+                      <div class="dot" />
+                      <div class="track-name">
+                        {t.artist} - {t.title}
+                      </div>
+                    </div>
+                  ),
+                )
+            }
           </div>
         </div>
       </div>
@@ -249,7 +255,7 @@ const firstDate = first
   }
 
   .detail-desc-label {
-    padding: 4px 13px 6px;
+    padding: 6px 13px 4px;
     font-size: 0.8rem;
     font-weight: 900;
     letter-spacing: 0.1em;
@@ -271,7 +277,7 @@ const firstDate = first
     color: #000;
     font-weight: 900;
     background: #ffecdc;
-    padding: 2px 13px;
+    padding: 4px 13px 0px;
   }
 
   /* ── TRACKLIST BOX ─────────────────────────── */
@@ -285,7 +291,7 @@ const firstDate = first
   }
 
   .detail-tracklist-label {
-    padding: 4px 13px 6px;
+    padding: 6px 13px 4px;
     font-size: 0.8rem;
     font-weight: 900;
     letter-spacing: 0.1em;
@@ -301,7 +307,7 @@ const firstDate = first
     display: flex;
     align-items: center;
     gap: 8px;
-    padding: 6px 16px;
+    padding: 8px 16px 6px;
     background: #000;
     border-bottom: 1.5px solid #ffecdc;
   }
