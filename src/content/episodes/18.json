@@ -1,0 +1,75 @@
+{
+  "number": 18,
+  "title": "EP18 | HIGH SPIRITS",
+  "date": "2026-12-31",
+  "published": false,
+  "description": "The days between Christmas and New Year's exist in a strange little haze: the presents have been opened, the leftovers are dwindling, nobody quite knows what day it is, and there's usually a drink somewhere nearby. With High Spirits, we're raising a glass to the inbetween with a collection of songs about the highs and lows of drinking.",
+  "image": "/episode-icons/18.png",
+  "audioSrc": "https://bucket.consolidated.radio/e17%20The%20Christmas%20Vacation.mp3",
+  "tracks": [
+    {
+      "artist": "BEACH HOUSE",
+      "title": "DRUNK IN L.A."
+    },
+    {
+      "artist": "LOU REED",
+      "title": "THE POWER OF POSITIVE DRINKING"
+    },
+    {
+      "artist": "THE KINKS",
+      "title": "ALCOHOL"
+    },
+    {
+      "artist": "THE RACONTEURS",
+      "title": "CAROLINA DRAMA"
+    },
+    {
+      "artist": "THE STOKES",
+      "title": "ON THE OTHER SIDE"
+    },
+    {
+      "artist": "PEACH PIT",
+      "title": "BLACK LICORICE"
+    },
+    {
+      "artist": "MF DOOM",
+      "title": "ONE BEER"
+    },
+    {
+      "artist": "CAROLINE POLACHEK",
+      "title": "SO HOT YOU'RE HURTING MY FEELINGS"
+    },
+    {
+      "artist": "PALE WAVES",
+      "title": "THERE'S A HONEY"
+    },
+    {
+      "artist": "THE HUSH SOUND",
+      "title": "WINE RED"
+    },
+    {
+      "artist": "CHAPPELL ROAN",
+      "title": "RED WINE SUPERNOVA"
+    },
+    {
+      "artist": "CAGE THE ELEPHANT",
+      "title": "THAT'S RIGHT"
+    },
+    {
+      "artist": "TOPS",
+      "title": "CHLORINE"
+    },
+    {
+      "artist": "ARCTIC MONKEYS",
+      "title": "OPENING NIGHT"
+    },
+    {
+      "artist": "EELS",
+      "title": "CLIMBING TO THE MOON"
+    },
+    {
+      "artist": "RANDY NEWMAN",
+      "title": "WANDERING BOY"
+    }
+  ]
+}
